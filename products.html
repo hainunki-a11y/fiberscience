@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products | FibreScience Professional Hair Care Solutions</title>
+    <meta
+      name="description"
+      content="Explore FibreScience hair care products designed to target hair fall, thinning, dandruff and scalp concerns."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Page loader overlay -->
+    <div id="page-loader" class="visible">
+      <div class="page-loader-inner">
+        <div class="page-loader-spinner"></div>
+        <div class="page-loader-text">Preparing FibreScience experience…</div>
+      </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="logo">
+          <span class="logo-badge">FS</span>
+          FibreScience
+        </a>
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html" class="active">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="https://wa.me/919876543210" target="_blank" class="btn btn-secondary">Book Consultation</a>
+        </div>
+        <button class="menu-toggle" aria-label="Toggle menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="page-hero section">
+      <div class="container">
+        <div class="section-title fade-section">
+          <span class="overline">Product portfolio</span>
+          <h2>Targeted rituals for every hair concern</h2>
+          <p>
+            Use this grid to walk your client through the core range and how each SKU maps to real-world hair and scalp
+            concerns.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILTERS -->
+    <section class="section section-light">
+      <div class="container">
+        <div class="product-filters fade-section">
+          <button class="filter-btn active" data-filter="all" data-testid="filter-all">All concerns</button>
+          <button class="filter-btn" data-filter="fall" data-testid="filter-fall">Hair fall & thinning</button>
+          <button class="filter-btn" data-filter="density" data-testid="filter-density">Receding hairline & density loss</button>
+          <button class="filter-btn" data-filter="scalp" data-testid="filter-scalp">Dandruff & scalp discomfort</button>
+        </div>
+
+        <!-- Product grid -->
+        <div class="products-list-grid">
+          <article class="product-card-alt fade-section fade-delay-1" id="root-fortify" data-concern="fall" data-testid="product-detail-root-fortify">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=80"
+                alt="Root Fortify Shampoo"
+              />
+            </div>
+            <div>
+              <span class="tag"><i class="fas fa-tag"></i> Hair fall & thinning</span>
+              <h3>Root Fortify Shampoo</h3>
+              <p>
+                Strengthens follicles, reduces breakage and supports density when used 3–4 times per week.
+              </p>
+              <p style="font-size: 0.86rem; color: var(--primary-deep); margin-top: 8px;">
+                <i class="fas fa-check-circle"></i> Key actives: Redensyl • Biotin • Saw Palmetto
+              </p>
+            </div>
+            <div style="margin-top: 16px; font-size: 0.84rem; color: var(--text-muted);">
+              <div style="margin-bottom: 12px;"><i class="fas fa-info-circle"></i> Ideal for: early-stage hair fall, postpartum shedding.</div>
+              <div class="product-actions" style="display: flex; gap: 12px; margin-top: 14px;">
+                <a
+                  href="https://wa.me/919876543210"
+                  target="_blank"
+                  class="btn btn-primary"
+                  style="flex: 1; text-align: center; padding: 12px 16px; font-size: 0.82rem;"
+                  data-testid="buy-root-fortify"
+                >
+                  <i class="fas fa-shopping-cart"></i> Buy Product
+                </a>
+                <button
+                  class="btn btn-outline"
+                  data-modal-product
+                  data-name="Root Fortify Shampoo"
+                  data-details="A sulphate-free shampoo built around Redensyl and supportive actives to reduce hair fall and improve hair anchoring over 6–8 weeks of consistent use. Use 3-4 times per week, massaging into wet scalp for 1-2 minutes before rinsing."
+                  style="flex: 1; padding: 12px 16px; font-size: 0.82rem;"
+                  data-testid="protocol-root-fortify"
+                >
+                  <i class="fas fa-clipboard-list"></i> Protocol
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card-alt fade-section fade-delay-2" id="peptide-serum" data-concern="density" data-testid="product-detail-peptide-serum">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1600857062241-98e5dba7f214?auto=format&fit=crop&w=800&q=80"
+                alt="Peptide Growth Serum"
+              />
+            </div>
+            <div>
+              <span class="tag"><i class="fas fa-tag"></i> Receding hairline & density</span>
+              <h3>Peptide Growth Serum</h3>
+              <p>
+                Targets the hair growth cycle to encourage visibly fuller hair along the hairline and crown.
+              </p>
+              <p style="font-size: 0.86rem; color: var(--primary-deep); margin-top: 8px;">
+                <i class="fas fa-check-circle"></i> Key actives: Peptides • Rosemary • Caffeine
+              </p>
+            </div>
+            <div style="margin-top: 16px; font-size: 0.84rem; color: var(--text-muted);">
+              <div style="margin-bottom: 12px;"><i class="fas fa-info-circle"></i> Ideal for: early thinning, widening parting, receding temples.</div>
+              <div class="product-actions" style="display: flex; gap: 12px; margin-top: 14px;">
+                <a
+                  href="https://wa.me/919876543210"
+                  target="_blank"
+                  class="btn btn-primary"
+                  style="flex: 1; text-align: center; padding: 12px 16px; font-size: 0.82rem;"
+                  data-testid="buy-peptide-serum"
+                >
+                  <i class="fas fa-shopping-cart"></i> Buy Product
+                </a>
+                <button
+                  class="btn btn-outline"
+                  data-modal-product
+                  data-name="Peptide Growth Serum"
+                  data-details="A lightweight, non-greasy serum designed for daily application on clean scalp, supporting the anagen (growth) phase with peptides and circulation-boosting actives. Apply 4-5 drops directly to clean, dry scalp focusing on areas of concern. Gently massage for 1 minute."
+                  style="flex: 1; padding: 12px 16px; font-size: 0.82rem;"
+                  data-testid="protocol-peptide-serum"
+                >
+                  <i class="fas fa-clipboard-list"></i> Protocol
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card-alt fade-section fade-delay-3" id="scalp-renew" data-concern="scalp" data-testid="product-detail-scalp-renew">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1631729371254-42c2892f0e6e?auto=format&fit=crop&w=800&q=80"
+                alt="Scalp Renew Shampoo"
+              />
+            </div>
+            <div>
+              <span class="tag"><i class="fas fa-tag"></i> Dandruff & sensitivity</span>
+              <h3>Scalp Renew Shampoo</h3>
+              <p>
+                Gently exfoliates, calms itch and restores scalp comfort without stripping natural oils.
+              </p>
+              <p style="font-size: 0.86rem; color: var(--primary-deep); margin-top: 8px;">
+                <i class="fas fa-check-circle"></i> Key actives: Salicylic Acid • Zinc Pyrithione • Tea Tree
+              </p>
+            </div>
+            <div style="margin-top: 16px; font-size: 0.84rem; color: var(--text-muted);">
+              <div style="margin-bottom: 12px;"><i class="fas fa-info-circle"></i> Ideal for: stubborn dandruff, flaky scalp, product build-up.</div>
+              <div class="product-actions" style="display: flex; gap: 12px; margin-top: 14px;">
+                <a
+                  href="https://wa.me/919876543210"
+                  target="_blank"
+                  class="btn btn-primary"
+                  style="flex: 1; text-align: center; padding: 12px 16px; font-size: 0.82rem;"
+                  data-testid="buy-scalp-renew"
+                >
+                  <i class="fas fa-shopping-cart"></i> Buy Product
+                </a>
+                <button
+                  class="btn btn-outline"
+                  data-modal-product
+                  data-name="Scalp Renew Shampoo"
+                  data-details="A rebalancing shampoo with gentle chemical exfoliation to lift flakes, paired with soothing and antimicrobial agents for long-term scalp comfort. Use 2-3 times per week, leaving on for 3-5 minutes before rinsing thoroughly."
+                  style="flex: 1; padding: 12px 16px; font-size: 0.82rem;"
+                  data-testid="protocol-scalp-renew"
+                >
+                  <i class="fas fa-clipboard-list"></i> Protocol
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIMPLE MODAL -->
+    <div class="product-detail-modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="close-modal" aria-label="Close">
+          <i class="fas fa-times"></i>
+        </button>
+        <h3 class="modal-title" style="margin-bottom: 14px;">Product protocol</h3>
+        <p class="modal-body" style="font-size: 0.94rem; color: var(--text-soft); line-height: 1.7;">
+          Details will appear here.
+        </p>
+      </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919876543210" target="_blank" class="floating-whatsapp" aria-label="Chat on WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-top">
+        <div>
+          <h3>FibreScience</h3>
+          <p>The science of stronger, healthier hair.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <p><a href="index.html">Home</a></p>
+          <p><a href="about.html">Our Science</a></p>
+          <p><a href="products.html">Products</a></p>
+          <p><a href="contact.html">Contact</a></p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p><i class="fas fa-envelope"></i> contact@fibrescience.in</p>
+          <p><i class="fab fa-whatsapp"></i> +91 98765 43210</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2023 FibreScience. All rights reserved.
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

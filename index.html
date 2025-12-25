@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FibreScience | The Science of Stronger, Healthier Hair</title>
+    <meta
+      name="description"
+      content="FibreScience blends biomimetic science with potent botanicals to create clean, targeted hair care for stronger, healthier hair."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Page loader overlay -->
+    <div id="page-loader" class="visible">
+      <div class="page-loader-inner">
+        <div class="page-loader-spinner"></div>
+        <div class="page-loader-text">Preparing FibreScience experience…</div>
+      </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="logo">
+          <span class="logo-badge">FS</span>
+          FibreScience
+        </a>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="https://wa.me/919876543210" target="_blank" class="btn btn-secondary">Book Consultation</a>
+        </div>
+        <button class="menu-toggle" aria-label="Toggle menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy fade-section">
+          <div class="badge-soft">
+            <span class="dot"></span>
+            Clinically inspired • Botanically powered
+          </div>
+          <h1>
+            The science of
+            <span>stronger, healthier hair</span>
+          </h1>
+          <p>
+            Advanced biomimetic formulas fused with precision natural extracts. Clean, ethical hair care designed to
+            target hair fall, thinning and scalp concerns at the root.
+          </p>
+          <div class="hero-actions">
+            <a href="products.html" class="btn btn-primary" data-testid="explore-products-btn">Explore Products</a>
+            <a href="about.html" class="btn btn-secondary" data-testid="our-science-btn">Our Science</a>
+          </div>
+          <p class="hero-note">
+            <i class="fas fa-check-circle"></i> Free from SLS, parabens, silicones • Cruelty-free & vegan-friendly
+          </p>
+        </div>
+
+        <div class="hero-visual fade-section">
+          <div class="hero-panel">
+            <div class="hero-carousel">
+              <div class="carousel-container">
+                <div class="carousel-slides">
+                  <div class="carousel-slide active">
+                    <div class="carousel-image">
+                      <img
+                        src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=80"
+                        alt="Root Fortify Shampoo"
+                      />
+                    </div>
+                    <div class="carousel-content">
+                      <h3>Root Fortify Shampoo</h3>
+                      <p>Reduces hair fall by 70% in 6-8 weeks</p>
+                    </div>
+                  </div>
+
+                  <div class="carousel-slide">
+                    <div class="carousel-image">
+                      <img
+                        src="https://images.unsplash.com/photo-1600857062241-98e5dba7f214?auto=format&fit=crop&w=800&q=80"
+                        alt="Peptide Growth Serum"
+                      />
+                    </div>
+                    <div class="carousel-content">
+                      <h3>Peptide Growth Serum</h3>
+                      <p>Visible density boost along hairline</p>
+                    </div>
+                  </div>
+
+                  <div class="carousel-slide">
+                    <div class="carousel-image">
+                      <img
+                        src="https://images.unsplash.com/photo-1631729371254-42c2892f0e6e?auto=format&fit=crop&w=800&q=80"
+                        alt="Scalp Renew Shampoo"
+                      />
+                    </div>
+                    <div class="carousel-content">
+                      <h3>Scalp Renew Shampoo</h3>
+                      <p>Controls dandruff and relieves itch</p>
+                    </div>
+                  </div>
+                </div>
+
+                <button class="carousel-btn prev" aria-label="Previous slide">
+                  <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn next" aria-label="Next slide">
+                  <i class="fas fa-chevron-right"></i>
+                </button>
+              </div>
+
+              <div class="carousel-indicators">
+                <button class="indicator active" aria-label="Slide 1"></button>
+                <button class="indicator" aria-label="Slide 2"></button>
+                <button class="indicator" aria-label="Slide 3"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAND PROMISE -->
+    <section class="promise-section section section-light">
+      <div class="container">
+        <div class="section-title fade-section">
+          <span class="overline">Brand promise</span>
+          <h2>Clean. Precise. Proven.</h2>
+          <p>
+            Every FibreScience formula is built on clinically studied actives, precisely dosed and paired with supportive
+            botanicals.
+          </p>
+        </div>
+        <div class="promise-grid">
+          <div class="promise-card fade-section fade-delay-1" data-testid="science-backed-card">
+            <div class="promise-icon">
+              <i class="fas fa-flask"></i>
+            </div>
+            <h3>Science-Backed</h3>
+            <p>Formulas powered by proven actives like Redensyl, peptides and caffeine.</p>
+          </div>
+          <div class="promise-card fade-section fade-delay-2" data-testid="naturally-powered-card">
+            <div class="promise-icon">
+              <i class="fas fa-leaf"></i>
+            </div>
+            <h3>Naturally Powered</h3>
+            <p>Enhanced with targeted botanicals like rosemary, bhringraj and tea tree.</p>
+          </div>
+          <div class="promise-card fade-section fade-delay-3" data-testid="clean-ethics-card">
+            <div class="promise-icon">
+              <i class="fas fa-hand-sparkles"></i>
+            </div>
+            <h3>Clean Ethics</h3>
+            <p>Free from SLS, parabens and silicones. Cruelty-free & vegan-friendly.</p>
+          </div>
+          <div class="promise-card fade-section fade-delay-4" data-testid="targeted-solutions-card">
+            <div class="promise-icon">
+              <i class="fas fa-bullseye"></i>
+            </div>
+            <h3>Targeted Solutions</h3>
+            <p>Each formula addresses a specific hair or scalp concern at its root.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="featured-products section">
+      <div class="container">
+        <div class="section-title fade-section">
+          <span class="overline">Portfolio highlight</span>
+          <h2>Best Sellers</h2>
+          <p>Hero products that consistently deliver visible, repeatable results.</p>
+        </div>
+        <div class="products-grid">
+          <!-- Product 1 -->
+          <article class="product-card fade-section fade-delay-1" data-testid="product-root-fortify">
+            <div class="product-badge">Best Seller</div>
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=80"
+                alt="Root Fortify Shampoo"
+              />
+            </div>
+            <div class="product-info">
+              <h3>Root Fortify Shampoo</h3>
+              <p class="product-ingredients"><i class="fas fa-certificate"></i> Redensyl • Biotin • Saw Palmetto</p>
+              <p class="product-desc">Reduces hair fall and strengthens follicles for fuller-feeling hair.</p>
+              <div class="product-footer">
+                <p class="product-price">₹ 499</p>
+                <a href="products.html#root-fortify" class="btn btn-outline" data-testid="view-root-fortify">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="product-card fade-section fade-delay-2" data-testid="product-peptide-serum">
+            <div class="product-badge featured">Featured</div>
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1600857062241-98e5dba7f214?auto=format&fit=crop&w=800&q=80"
+                alt="Peptide Growth Serum"
+              />
+            </div>
+            <div class="product-info">
+              <h3>Peptide Growth Serum</h3>
+              <p class="product-ingredients"><i class="fas fa-certificate"></i> Rosemary Oil • Caffeine • Procapil</p>
+              <p class="product-desc">Targets the hair cycle to support new growth and visible density.</p>
+              <div class="product-footer">
+                <p class="product-price">₹ 699</p>
+                <a href="products.html#peptide-serum" class="btn btn-outline" data-testid="view-peptide-serum">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="product-card fade-section fade-delay-3" data-testid="product-scalp-renew">
+            <div class="product-badge new">New</div>
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1631729371254-42c2892f0e6e?auto=format&fit=crop&w=800&q=80"
+                alt="Scalp Renew Shampoo"
+              />
+            </div>
+            <div class="product-info">
+              <h3>Scalp Renew Shampoo</h3>
+              <p class="product-ingredients"><i class="fas fa-certificate"></i> Salicylic Acid • Zinc Pyrithione • Tea Tree</p>
+              <p class="product-desc">Controls dandruff, relieves itch and restores lasting scalp comfort.</p>
+              <div class="product-footer">
+                <p class="product-price">₹ 449</p>
+                <a href="products.html#scalp-renew" class="btn btn-outline" data-testid="view-scalp-renew">View details</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials section section-light">
+      <div class="container">
+        <div class="section-title fade-section">
+          <span class="overline">Social proof</span>
+          <h2>Real Results</h2>
+          <p>Stories from customers who trusted FibreScience with their most persistent hair concerns.</p>
+        </div>
+        <div class="testimonial-grid">
+          <div class="testimonial-card fade-section fade-delay-1" data-testid="testimonial-1">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>
+              "My hair fall reduced by 70% in just 6 weeks with Root Fortify. This is the only shampoo that worked on my
+              thinning hair."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">PM</div>
+              <div>
+                <strong>Priya M.</strong>
+                <span>Mumbai</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card fade-section fade-delay-2" data-testid="testimonial-2">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>
+              "The Peptide Serum transformed my hairline. I can see baby hairs growing where it was receding. Incredible
+              product!"
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">RK</div>
+              <div>
+                <strong>Rohan K.</strong>
+                <span>Delhi</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card fade-section fade-delay-3" data-testid="testimonial-3">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>
+              "After years of dandruff, Scalp Renew gave me relief in 3 washes. My scalp finally feels clean and calm."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">AS</div>
+              <div>
+                <strong>Anjali S.</strong>
+                <span>Bangalore</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section section">
+      <div class="container">
+        <div class="cta-inner fade-section">
+          <div class="cta-icon">
+            <i class="fas fa-comments"></i>
+          </div>
+          <h2>Ready to transform your clients' hair health?</h2>
+          <p>
+            Use FibreScience to build simple, targeted rituals for hair fall, density and scalp confidence.
+          </p>
+          <div style="margin-top: 24px;">
+            <a href="contact.html" class="btn btn-primary btn-lg" data-testid="contact-us-btn">Contact Us Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919876543210" target="_blank" class="floating-whatsapp" data-testid="floating-whatsapp" aria-label="Chat on WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-top">
+        <div>
+          <h3>FibreScience</h3>
+          <p>The science of stronger, healthier hair.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <p><a href="index.html">Home</a></p>
+          <p><a href="about.html">Our Science</a></p>
+          <p><a href="products.html">Products</a></p>
+          <p><a href="contact.html">Contact</a></p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p><i class="fas fa-envelope"></i> contact@fibrescience.in</p>
+          <p><i class="fab fa-whatsapp"></i> +91 98765 43210</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2023 FibreScience. All rights reserved.
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
